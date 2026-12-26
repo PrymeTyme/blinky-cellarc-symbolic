@@ -1,0 +1,42 @@
+{
+  "created_utc": "2026-12-24T12:25:02.232520+00:00",
+  "updated_utc": "2026-12-24T12:59:39.923354+00:00",
+  "artifacts": {
+    "benchmarks/blinky_m32_ft_v5.py": {
+      "sha256": "6d3414cea874700e1d72210d9a5b77f3eab125042c08225d64f2d6d5bc941b32",
+      "bytes": 50332
+    },
+    "benchmarks/cellarc_ft_adapter.py": {
+      "sha256": "df08918252dd29ec5d2c635f4d60dbaa55caf42216d3ff97b238c745a012a762",
+      "bytes": 35239
+    },
+    "benchmarks/blinky_cellarc_solver.py": {
+      "sha256": "fda6c7fab8181212df169f194483726cd21c611f0bf8de507c33d21bb6c3552b",
+      "bytes": 1864
+    },
+    "benchmarks/test_cellarc_solver_parity.py": {
+      "sha256": "72aa81f5e58624672472e783243404b349fe9dfb95e0eb11233ab6b8ee8d8c01",
+      "bytes": 2189
+    },
+    "benchmarks/diag_cellarc_val_tcells.py": {
+      "sha256": "e7375917a6613a0413764f716d6a1e8cbbfd5c2d5403130e2622621fdada797b",
+      "bytes": 2854
+    },
+    "docs/blinky_ca_ft_report.md": {
+      "sha256": "174ec57f03e67bccf555c1bb964fbd7b382849b9e8d7724ea7a6f676d9c921e0",
+      "bytes": 10036
+    },
+    "benchmarks/cellarc_submission/val.jsonl": {
+      "sha256": "f70b65ad2d86883426331a25b1a61f0632c5f594565c0bec16e17b4ffa85fcae",
+      "bytes": 125627
+    },
+    "benchmarks/cellarc_submission/test_interpolation.jsonl": {
+      "sha256": "c3a619d23ebe3e5aeebcfb3a5c06404b254eee1e942f0377be9d83f6482b8ae7",
+      "bytes": 125297
+    },
+    "benchmarks/cellarc_submission/test_extrapolation.jsonl": {
+      "sha256": "4cd0aeb60615665c6d7b366badfa244936d09c0259464bdce8d603e52c01f2d5",
+      "bytes": 124754
+    }
+  }
+}
